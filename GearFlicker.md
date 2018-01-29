@@ -7,6 +7,6 @@
 * 	`void Set(float val);`
 * 	`void Update();`
 ## private methods + data:
-	* `CANTalon a_GearFlicker;`
+*       `CANTalon a_GearFlicker;`
 * 	`float setVal;`
 * 	`float tLastSet;`
